@@ -11,6 +11,10 @@ fun fact: i messed it up 2 times :C
 
 Open-source keyboard firmware for Atmel AVR and Arm USB families!
 
+## installation guide :D
+
+if you wanna make this project i recommend you go through the files i gave!
+
 ##pictures of the project!
 <img width="960" height="518" alt="image" src="https://github.com/user-attachments/assets/6eb1f49e-bd01-4503-8d86-8ded50ec0eac" />
 <img width="960" height="515" alt="image" src="https://github.com/user-attachments/assets/b8ce4e43-8bc1-4f69-9ebe-569785ac890f" />
