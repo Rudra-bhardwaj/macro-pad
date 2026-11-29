@@ -8,6 +8,7 @@ its purpose is to get the keys to get assigned to different shortcuts which is d
 ###what is QMK Firmware
 
 Open-source keyboard firmware for Atmel AVR and Arm USB families!
+
 ##pictures of the project!
 <img width="960" height="518" alt="image" src="https://github.com/user-attachments/assets/6eb1f49e-bd01-4503-8d86-8ded50ec0eac" />
 <img width="960" height="515" alt="image" src="https://github.com/user-attachments/assets/b8ce4e43-8bc1-4f69-9ebe-569785ac890f" />
