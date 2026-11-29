@@ -5,6 +5,8 @@ i built a little macropad thats fully custom!
 
 its purpose is to get the keys to get assigned to different shortcuts which is done by a application known as 'QMK Firmware' and you need 0 knowledge to asign them
 
+fun fact: i messed it up 2 times :C
+
 ###what is QMK Firmware
 
 Open-source keyboard firmware for Atmel AVR and Arm USB families!
