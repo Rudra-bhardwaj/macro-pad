@@ -1,8 +1,12 @@
 # macro-pad
 hey! i am rudra.
+
 i built a little macropad thats fully custom!
+
 its purpose is to get the keys to get assigned to different shortcuts which is done by a application known as 'QMK Firmware' and you need 0 knowledge to asign them
+
 ###what is QMK Firmware
+
 Open-source keyboard firmware for Atmel AVR and Arm USB families!
 ##pictures of the project!
 <img width="960" height="518" alt="image" src="https://github.com/user-attachments/assets/6eb1f49e-bd01-4503-8d86-8ded50ec0eac" />
